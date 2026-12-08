@@ -1,5 +1,10 @@
 # motiontag SDK Flutter Plugin changelog
 
+## Unreleased
+
+- Remove CocoaPods support for iOS: the plugin's `motiontag_sdk.podspec` is deleted and the iOS SDK is now provided only via Swift Package Manager
+- Update motiontag iOS SDK to 8.1.5
+
 ## Version 0.3.1 *(2026-10-07)*
 
 - Update motiontag iOS SDK to 8.1.2. `MotionTagCore.initialize(using:launchOptions:)` now throws; call it with `try` in your `AppDelegate`
