@@ -13,7 +13,7 @@ steps:
       mode: 'auto'
       channel: 'stable'
       version: 'custom'
-      customVersion: '3.41.0'
+      customVersion: '3.44.2'
 
   - task: FlutterCommand@0
     displayName: 'Get dependencies'

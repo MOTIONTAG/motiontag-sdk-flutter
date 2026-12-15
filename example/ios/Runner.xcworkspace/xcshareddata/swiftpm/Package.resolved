@@ -5,8 +5,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/MOTIONTAG/motiontag-sdk-ios-releases.git",
       "state" : {
-        "revision" : "05c5a720036854aea64d951cb9661d70dc2b57ad",
-        "version" : "8.1.2"
+        "revision" : "ca54a949b811ba2f23393386b8496170df7ce493",
+        "version" : "8.1.5"
       }
     }
   ],
